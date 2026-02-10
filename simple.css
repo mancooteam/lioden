@@ -1,0 +1,9 @@
+.containerdesc {
+    display: flex;
+}
+
+.cc {
+    width: 50%;
+    max-height: 300px;
+    overflow: auto;
+}
